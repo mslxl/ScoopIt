@@ -1,15 +1,15 @@
 {
-    "version": "8.2.6.0",
+    "version": "8.2.7.0",
     "description": "让你的 Windows 电脑成为高效办公平台",
     "license": "Unknown",
     "architecture": {
         "64bit": {
             "url": "https://www.dida365.com/down/getApp/download?type=win64#/dl.exe",
-            "hash": "46516694fafcc2d90739dd0cbc199ba626e54c11571b04c1c255dc30f343280e"
+            "hash": "8341cf2b41e120c6fb906c47110bc75c2489ad3826ddee138e4ce5a9c5c6af4e"
         },
         "32bit": {
             "url": "https://www.dida365.com/down/getApp/download?type=win#/dl.exe",
-            "hash": "22c6db92d34c7a340628fb832e9015b47199851ffcf87ded037803b35a753984"
+            "hash": "a6c9649f3c6860cdac81c5e099886903bee424d94ad1cfee5c99669dcfb585f1"
         }
     },
     "innosetup": true,
