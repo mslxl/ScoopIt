@@ -1,5 +1,5 @@
 {
-    "version": "464_1615",
+    "version": "466_1617",
     "description": "ad-free, non-intrusive, and non-background-running bookkeeping app",
     "homepage": "https://www.qianjiapp.com/",
     "license": {
@@ -8,9 +8,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://app.qianjiapp.com/qianji_464_1615.zip",
-            "hash": "d271871b40ecc3774a36152d5d2b5547ed8a708799854a294a7302e82852fbbe",
-            "extract_dir": "qianji_464_1615"
+            "url": "https://app.qianjiapp.com/qianji_466_1617.zip",
+            "hash": "dfae0728c649fe5767ca65bc83aedada511c5babf194c771b446ba3897c014fe",
+            "extract_dir": "qianji_466_1617"
         }
     },
     "bin": "qianji.exe",
