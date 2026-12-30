@@ -1,7 +1,7 @@
 {
     "description": "一站式在线弹幕追番平台",
-    "url": "https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0-windows-x86_64.zip",
-    "hash": "0535a5ac1359182e4042d22204dc7f50ab71d2f2c8345a502b4a0d7e76943393",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-x86_64.zip",
+    "hash": "730935526412d66d53bab7b35978287ed8e19e5c65753c4747a3647a5a2c329b",
     "homepage": "https://github.com/open-ani/animeko",
     "shortcuts": [
         [
@@ -11,7 +11,7 @@
     ],
     "extract_dir": "Ani",
     "license": "AGPL-3.0-only",
-    "version": "6.5.0",
+    "version": "6.5.1",
     "checkver": "github",
     "installer": {
         "script": [
